@@ -8,4 +8,11 @@
 
 For hard-to-reach regressions, use reproducible local or test-only fixtures (fixed seed, boss phase, low health, or save state) to reach the exact transition. Pair that shortcut with at least one browser run from the normal player entry point; test keyboard or touch as appropriate and capture the shortest useful evidence. Keep fixture controls out of production builds. See MengTo's [playable web game QA](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/test-playable-web-games/SKILL.md).
 
+## When the playable slice needs more
+
+- **Vanilla Three.js structure:** Start with the official [Making a Game guide](https://threejs.org/manual/pages/game.html) for connecting scene objects, gameplay components, and animation. [Sketchbook](https://github.com/bjgrosse/sketchbook) is an inspectable third-person and vehicle example; use it to study interactions, not as a default starter or dependency baseline.
+- **NPC behavior:** Consider [Yuka](https://github.com/Mugen87/yuka) when steering, state, or navigation behavior needs a reusable layer. Keep render transforms, collider state, and NPC intent synchronized; verify patrol, blocked paths, and resets.
+- **Slow asset loading:** Consider [glTF Transform](https://gltf-transform.dev/) to optimize a representative GLB. Compare download size, decode time, visuals, and animation in a target build. Ensure any added compression has a supported loader.
+- **Contact, movement, or sound:** Open [browser-game physics](browser-physics.md) for slopes, impacts, and controller tuning, or [game audio](game-audio.md) for footsteps, spatial ambience, and event-driven playback.
+
 Optional: [Three.js Game Skills](https://github.com/majidmanzarpour/threejs-game-skills) for targeted gameplay or QA ideas; [Model Viewer](https://github.com/google/model-viewer) for a product/model preview or supported AR flow, not a game runtime. For visual issues, see [rendering and polish](rendering-and-polish.md).
