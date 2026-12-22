@@ -23,6 +23,7 @@ Identify the engine and version, target platform, input devices, relevant scene 
 | HUD, menus, input flow, or visual references | Use Game UI Research when available or inspect the project's own UI and reference material to adapt useful patterns into original screens. Specify input prompts, initial focus, navigation, confirmation, and back behavior where applicable. Use [Frontend](../frontend/SKILL.md) for companion web interfaces. |
 | Browser games (Three.js, R3F, Babylon.js, PlayCanvas, Phaser, PixiJS) | Open [browser-game playbook](references/browser-games.md). Load [frontend](../frontend/SKILL.md) for HUD, menus, or web shell and [backend](../backend/SKILL.md) only for server features. |
 | Visual/game-feel polish | Open [rendering and polish](references/rendering-and-polish.md) for symptom-to-technique choices and measurable checks. |
+| Bosses, procedural levels, or combat effects | Open [encounters and procedural levels](references/encounters-and-levels.md) for readable attacks, reachable layouts, and repeatable polish checks. |
 | Other engines | Follow the project's own tools and conventions. Verify availability before promising live editor work. |
 
 Resolve plugin references by name in the current catalog. Use only the routes the task requires. A missing editor connection still permits source or asset inspection when those files are accessible.

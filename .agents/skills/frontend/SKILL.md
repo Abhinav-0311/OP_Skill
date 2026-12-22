@@ -38,6 +38,7 @@ For a new surface or substantial redesign, agree on the primary user flow, visua
 ## References
 
 - [Motion and visual toolkit](references/motion-and-design.md) for GSAP, Vanta.js, Lenis, and optional design resources. Use CSS or existing primitives first; one owner per animation or scroll loop. For browser HUD and shell, align start, pause, resume, retry, focus, and touch behavior with the game loop.
+- [Reference-led pages](references/reference-led-pages.md) for landing pages based on screenshots, recordings, or a 3D scene. Use it when a single hero capture misses the page's structure or interaction behavior.
 
 Use the matching reference when a decision needs more detail. This combined workflow defines the scope and deliverables.
 
