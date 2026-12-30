@@ -16,3 +16,12 @@ For hard-to-reach regressions, use reproducible local or test-only fixtures (fix
 - **Contact, movement, or sound:** Open [browser-game physics](browser-physics.md) for slopes, impacts, and controller tuning, or [game audio](game-audio.md) for footsteps, spatial ambience, and event-driven playback.
 
 Optional: [Three.js Game Skills](https://github.com/majidmanzarpour/threejs-game-skills) for targeted gameplay or QA ideas; [Model Viewer](https://github.com/google/model-viewer) for a product/model preview or supported AR flow, not a game runtime. For visual issues, see [rendering and polish](rendering-and-polish.md).
+
+## Three.js troubleshooting
+
+Pick one Mergestorm guide by symptom. Use the examples to isolate the cause in the existing stack; no kit installation is needed.
+
+- [Game loop](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-game-loop/SKILL.md): If local movement or the follow camera jitters, compare fixed simulation ticks with rendered frames and test at different refresh rates.
+- [Input handling](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-input-handling/SKILL.md): If short taps vanish or fire twice, test a rendered frame with no simulation tick followed by one with several. Check that an input edge survives until consumed once.
+- [Multiplayer sync](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-multiplayer-sync/SKILL.md): If only remote players stutter, reproduce with two clients and uneven snapshot delivery before changing local camera or simulation timing.
+- [Asset loading](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-asset-loading/SKILL.md): If repeated spawns refetch the same GLB or retries get stuck, inspect concurrent requests and confirm that a failed load can recover without retaining stale state.

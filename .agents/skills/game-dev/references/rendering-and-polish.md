@@ -13,3 +13,11 @@ Before adding effects, define an art direction, readable gameplay silhouettes, m
 | Skin, wax, or foliage looks unnaturally opaque | Subsurface scattering where materials and target renderer justify it | Scale, lighting response, cheaper material alternative |
 
 Pick a small set; do not sprinkle effects across the scene. Verify against the same camera, input, and target device. Consider [Material Maker](https://github.com/RodZill4/material-maker), [FastNoise Lite](https://github.com/Auburn/FastNoiseLite), [Effekseer](https://github.com/effekseer/Effekseer), or [PixelFX](https://github.com/patch-gg/pixelfx) only when their output/runtime fits the project.
+
+## Three.js diagnostics
+
+Use the matching Mergestorm guide as a reference; don't install the skill pack or replace the renderer for a single issue.
+
+- [Rendering performance](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-performance/SKILL.md): When reflections or post-processing slow a scene, measure frame time and draw calls with the same camera, resolution, and anti-aliasing. Isolate the main, reflection, and post-processing passes before changing quality settings.
+- [Lighting and reflections](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-game-rendering/SKILL.md): For weak bounce lighting or unconvincing reflections, compare one baked-light or reflection test scene against the baseline before adopting its Blender or rendering workflow.
+- [Character animation](https://github.com/marginsystems/threejs-game-rendering/blob/main/skills/threejs-character-animation/SKILL.md): If feet slide or transitions pop, inspect one gait cycle and one interrupted transition at gameplay speed and in slow motion. Validate foot contact and movement speed together.
